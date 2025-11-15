@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — MyBlog</title>
+  <link rel="stylesheet" href="../styles/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">Abeng</div>
+        <div class="nav-links">
+          <a href="../index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Project</a>
+          <a href="posts.html">Postingan</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container container-compact">
+    <section class="hero">
+      <h1 class="title">Contact</h1>
+      <p class="subtitle">Feel free to send a message using the form below.</p>
+
+      <form class="card" style="max-width:600px;margin-top:16px" action="mailto:info@example.com" method="post" enctype="text/plain">
+        <div class="form-row">
+          <label>Name</label>
+          <input type="text" name="name" required>
+        </div>
+        <div class="form-row">
+          <label>Email</label>
+          <input type="email" name="email" required>
+        </div>
+        <div class="form-row">
+          <label>Message</label>
+          <textarea name="message" rows="6" required></textarea>
+        </div>
+        <div style="margin-top:12px">
+          <button type="submit" style="padding:10px 16px;border-radius:8px;border:0;background:#0f172a;color:#fff">Send Message</button>
+        </div>
+      </form>
+
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+        <div>© <span id="year"></span> Abeng. All rights reserved.</div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="../scripts/app.js"></script>
+</body>
+</html>

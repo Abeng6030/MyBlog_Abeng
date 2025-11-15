@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home — MyBlog</title>
+  <meta name="description" content="Personal blog demo — Lorem ipsum." />
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">MyBlog</div>
+        <button class="menu-toggle" aria-expanded="false" aria-label="toggle menu">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="pages/about.html">About</a>
+          <a href="pages/projects.html">Project</a>
+          <a href="pages/posts.html">Postingan</a>
+          <a href="pages/contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="home">
+      <div class="hero-grid">
+        <div>
+          <div class="title">Halo, saya Abeng.</div>
+          <div class="subtitle">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div>
+          <div style="margin-top:22px">
+            <a href="pages/posts.html" class="readmore">Lihat tulisan →</a>
+          </div>
+
+          <div style="margin-top:28px">
+            <h3 class="section-title">Tentang singkat</h3>
+            <p class="color-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.</p>
+          </div>
+
+          <div style="margin-top:28px">
+            <h3 class="section-title">Proyek Terbaru</h3>
+            <div class="posts-grid">
+              <article class="card">
+                <h3>Project 1</h3>
+                <div class="meta color-muted">Web • Jan 2025</div>
+                <p class="excerpt">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              </article>
+              <article class="card">
+                <h3>Project 2</h3>
+                <div class="meta color-muted">Design • Dec 2024</div>
+                <p class="excerpt">Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+              </article>
+            </div>
+          </div>
+
+          <div style="margin-top:28px">
+            <h3 class="section-title">Posting Terbaru</h3>
+            <div class="posts-grid" id="home-latest">
+              <article class="card">
+                <h3>Lorem Ipsum Dolor Sit Amet</h3>
+                <div class="meta color-muted">Jan 12, 2024</div>
+                <p class="excerpt">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                <a href="pages/posts.html" class="readmore">Lihat semua posting →</a>
+              </article>
+              <article class="card">
+                <h3>Consectetur Adipiscing Elit</h3>
+                <div class="meta color-muted">Feb 5, 2024</div>
+                <p class="excerpt">Sed cursus ante dapibus diam.</p>
+                <a href="pages/posts.html" class="readmore">Lihat semua posting →</a>
+              </article>
+            </div>
+          </div>
+
+          <div style="margin-top:28px">
+            <a href="pages/contact.html" class="readmore">Let's Talk — Contact</a>
+          </div>
+        </div>
+
+        <aside>
+          <div class="about" id="about">
+            <h4>About</h4>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus imperdiet.</p>
+            <div class="socials">
+              <a href="#">Twitter</a>
+              <a href="#">Instagram</a>
+              <a href="#">GitHub</a>
+            </div>
+          </div>
+
+          <div style="height:18px"></div>
+
+          <div class="about" id="contact-quick">
+            <h4>Contact</h4>
+            <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+        <div>© <span id="year"></span> Abeng. All rights reserved.</div>
+        <div>Made with ❤️ — Native</div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="scripts/app.js"></script>
+</body>
+</html>
